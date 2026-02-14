@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Healthcare Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <span class="logo">🩺</span>
+        <h2>Healthcare Chatbot</h2>
+        <p class="subtitle">AI-based health guidance</p>
+    </div>
+
+    <div id="chat-box"></div>
+
+    <div class="input-area">
+        <input type="text" id="user-input" placeholder="Describe your symptoms..." />
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <div class="divider">OR</div>
+
+    <div class="ocr-area">
+        <label class="file-label">
+            📁 Upload Prescription
+            <input type="file" id="imageInput" hidden>
+        </label>
+        <button class="scan-btn" onclick="scanPrescription()">Scan</button>
+    </div>
+
+    <div class="ocr-result">
+        <pre id="ocrResult"></pre>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
